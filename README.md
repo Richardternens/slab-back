@@ -67,3 +67,9 @@ list of slabs that you can chance back to blocks:
 - waxed_exposed_cut_copper_slab
 - waxed_weathered_cut_copper_slab
 - waxed_oxidized_cut_copper_slab
+- Polished Cinnabar slab
+- Cinnabar Bricks slab
+- Cinnabar slab
+- Polished Sulfur slab
+- Sulfur Bricks slab
+- sulfur slab

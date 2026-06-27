@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "__"
+    ],
+    "key": {
+        "_": "minecraft:polished_sulfur_slab"
+    },
+    "result": {
+        "id": "minecraft:polished_sulfur",
+        "count": 1
+    },
+    "group": "uncraft slab"
+}

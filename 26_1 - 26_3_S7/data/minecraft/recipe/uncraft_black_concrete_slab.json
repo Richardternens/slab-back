@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "__"
+    ],
+    "key": {
+        "_": "minecraft:black_concrete_slab"
+    },
+    "result": {
+        "id": "minecraft:black_concrete",
+        "count": 1
+    },
+    "group": "uncraft slab"
+}

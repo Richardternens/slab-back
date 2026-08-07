@@ -9,61 +9,103 @@ https://modrinth.com/datapack/slab-back
 
 list of slabs that you can chance back to blocks:
 
-- oak_slab
-- spruce_slab
-- birch_slab
-- jungle_slab
-- dark_oak_slab
-- mangrove_slab
-- cherry_slab
-- bamboo_slab
-- bamboo_mosaic_slab
-- crimson_slab
-- warped_slab
-- Stone_slab
-- Cobblestone_slab
-- mossy_cobblestone_slab
-- smooth_stone_slab
-- stone_brick_slab
-- mossy_stone_brick_slab
-- granite_slab
-- polished_granite_slab
-- diorite_slab
-- polished_diorite_slab
-- andesite_slab
-- Polished_andesite_slab
-- cobbled_deepslate_slab
-- polished_deepslate_slab
-- deepslate_brick_slab
-- deepslate_tile_slab
-- tuff_slab
-- polished_tuff_slab
-- tuff_brick_slab
-- brick_slab
-- mud_brick_slab
-- sandstone_slab
-- smooth_sandstone_slab
-- cut_sandstone_slab
-- red_sandstone_slab
-- smooth_red_sandstone_slab
-- cut_red_sandstone_slab
-- prismarine_slab
-- prismarine_brick_slab
-- dark_prismarine_slab
-- nether_brick_slab
-- red_nether_brick_slab
-- blackstone_slab
-- polished_blackstone_slab
-- polished_blackstone_brick_slab
-- end_stone_brick_slab
-- purpur_slab
-- quartz_slab
-- smooth_quartz_slab
-- cut_copper_slab
-- exposed_cut_copper_slab
-- weathered_cut_copper_slab
-- oxidized_cut_copper_slab
-- waxed_cut_copper_slab
-- waxed_exposed_cut_copper_slab
-- waxed_weathered_cut_copper_slab
-- waxed_oxidized_cut_copper_slab
+- acacia slab
+- andesite slab
+- bamboo mosaic slab
+- bamboo slab
+- birch slab
+- black concrete slab
+- black wool slab
+- blackstone slab
+- blue concrete slab
+- blue wool slab
+- brick slab
+- brown concrete slab
+- brown wool slab
+- cherry slab
+- cinnabar brick slab
+- cinnabar slab
+- cobbled deepslate slab
+- cobblestone slab
+- crimson slab
+- cut copper slab
+- cut red sandstone slab
+- cut sandstone slab
+- cyan concrete slab
+- cyan wool slab
+- dark oak slab
+- dark prismarine slab
+- deepslate brick slab
+- deepslate tile slab
+- diorite slab
+- end stone brick slab
+- exposed cut copper slab
+- granite slab
+- gray concrete slab
+- gray wool slab
+- green concrete slab
+- green wool slab
+- jungle slab
+- light blue concrete slab
+- light blue wool slab
+- light gray concrete slab
+- light gray wool slab
+- lime concrete slab
+- lime wool slab
+- magenta concrete slab
+- magenta wool slab
+- mangrove slab
+- mossy cobblestone slab
+- mossy stone brick slab
+- mud brick slab
+- nether brick slab
+- oak slab
+- orange concrete slab
+- orange wool slab
+- oxidized cut copper slab
+- pale oak slab
+- pink concrete slab
+- pink wool slab
+- polished andesite slab
+- polished blackstone brick slab
+- polished blackstone slab
+- polished cinnabar slab
+- polished deepslate slab
+- polished diorite slab
+- polished granite slab
+- polished sulfur slab
+- polished tuff slab
+- poplar slab
+- prismarine brick slab
+- prismarine slab
+- purple concrete slab
+- purple wool slab
+- purpur slab
+- quartz slab
+- red concrete slab
+- red nether brick slab
+- red sandstone slab
+- red wool slab
+- resin brick slab
+- sandstone slab
+- smooth quartz slab
+- smooth red sandstone slab
+- smooth sandstone slab
+- smooth stone slab
+- spruce slab
+- stone brick slab
+- stone slab
+- sulfur brick slab
+- sulfur slab
+- tuff brick slab
+- tuff slab
+- warped slab
+- waxed cut copper slab
+- waxed exposed cut copper slab
+- waxed oxidized cut copper slab
+- waxed weathered cut copper slab
+- weathered cut copper slab
+- white concrete slab
+- white wool slab
+- yellow concrete slab
+- yellow wool slab

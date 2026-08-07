@@ -1,0 +1,14 @@
+{
+    "type": "minecraft:crafting_shaped",
+    "pattern": [
+        "__"
+    ],
+    "key": {
+        "_": "minecraft:poplar_slab"
+    },
+    "result": {
+        "id": "minecraft:poplar_planks",
+        "count": 1
+    },
+    "group": "uncraft slab"
+}

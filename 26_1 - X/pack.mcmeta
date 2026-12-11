@@ -2,7 +2,7 @@
   "id": "slab_back",
   "pack": {
     "min_format": 101,
-    "max_format": 121,
+    "max_format": 129,
     "description": "craft slabs back to blocks"
   }
 }
